@@ -1,5 +1,5 @@
 {
-  "name": "realtime-polling-backend",
+  "name": "Real-Time-Polling-Application-API",
   "version": "1.0.0",
   "description": "Real-time polling application backend with Express, Prisma, and WebSockets",
   "main": "src/index.js",
@@ -13,6 +13,11 @@
   "keywords": ["nodejs", "express", "prisma", "postgresql", "websockets", "polling"],
   "author": "",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ironspidy2506/Real-Time-Polling-Application-API"
+  },
+  "homepage": "https://github.com/Ironspidy2506/Real-Time-Polling-Application-API#readme",
   "dependencies": {
     "express": "^4.18.2",
     "prisma": "^5.7.1",

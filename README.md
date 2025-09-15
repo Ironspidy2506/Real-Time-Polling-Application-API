@@ -154,8 +154,8 @@ A high-performance, scalable Node.js backend service for real-time polling appli
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-org/realtime-polling-backend.git
-cd realtime-polling-backend
+git clone https://github.com/Ironspidy2506/Real-Time-Polling-Application-API
+cd Real-Time-Polling-Application-API
 
 # Verify Node.js version
 node --version  # Should be 18.0.0+
@@ -232,63 +232,13 @@ npm run start:pm2
 ### Environment Variables
 
 ```env
-# ===========================================
-# SERVER CONFIGURATION
-# ===========================================
+# Server Configuration
 NODE_ENV=development
 PORT=3000
-HOST=0.0.0.0
 CLIENT_URL=http://localhost:3000
 
-# ===========================================
-# DATABASE CONFIGURATION
-# ===========================================
+# Database Configuration
 DATABASE_URL="postgresql://username:password@localhost:5432/polling_db?schema=public"
-DATABASE_POOL_SIZE=10
-DATABASE_TIMEOUT=30000
-
-# ===========================================
-# SECURITY CONFIGURATION
-# ===========================================
-JWT_SECRET="your-super-secret-jwt-key-min-32-chars"
-JWT_EXPIRES_IN=7d
-BCRYPT_ROUNDS=12
-CORS_ORIGIN=http://localhost:3000
-
-# ===========================================
-# WEBSOCKET CONFIGURATION
-# ===========================================
-SOCKET_PING_TIMEOUT=60000
-SOCKET_PING_INTERVAL=25000
-SOCKET_MAX_CONNECTIONS=1000
-
-# ===========================================
-# LOGGING CONFIGURATION
-# ===========================================
-LOG_LEVEL=info
-LOG_FILE=logs/app.log
-LOG_MAX_SIZE=10m
-LOG_MAX_FILES=5
-
-# ===========================================
-# RATE LIMITING
-# ===========================================
-RATE_LIMIT_WINDOW_MS=900000
-RATE_LIMIT_MAX_REQUESTS=100
-
-# ===========================================
-# REDIS (Optional)
-# ===========================================
-REDIS_URL=redis://localhost:6379
-REDIS_PASSWORD=
-REDIS_DB=0
-
-# ===========================================
-# MONITORING
-# ===========================================
-ENABLE_METRICS=true
-METRICS_PORT=9090
-HEALTH_CHECK_INTERVAL=30000
 ```
 
 ### Database Configuration
